@@ -1,0 +1,48 @@
+
+/* College Site Pro (RTL, Arabic) — v2 */
+:root{--primary:#1F79CE;--accent:#2DB575;--bg:#f7f9fc;--text:#1a1a1a;--ink:#0f3c7f;--muted:#6b7280;--shadow:0 12px 30px rgba(0,0,0,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Cairo",Tahoma,Arial,sans-serif;color:var(--text);background:var(--bg)}
+a{color:var(--primary);text-decoration:none}a:hover{text-decoration:underline}img{max-width:100%;display:block}
+.container{width:min(1200px,92%);margin-inline:auto}
+/* Header / Nav */
+.site-header{position:sticky;top:0;z-index:50;background:#fff;box-shadow:var(--shadow)}
+.topbar{background:linear-gradient(135deg,var(--accent),var(--primary));color:#fff;padding:6px 0;font-size:13px}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;color:var(--primary)}
+.brand-logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--primary),var(--accent));box-shadow:var(--shadow)}
+.nav a{color:#111;font-weight:700;margin-inline:12px}.nav a.active{color:var(--primary)}
+.menu-toggle{display:none;border:0;background:transparent;font-size:28px}
+/* Hero */
+.hero{background:radial-gradient(900px 360px at 80% -50%,rgba(31,121,206,.15),transparent),#fff;border-bottom:1px solid #e9eef5}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:34px;padding:54px 0;align-items:center}
+.hero h1{font-size:42px;line-height:1.2;margin:0 0 10px;color:var(--ink)}.hero p.lead{font-size:18px;color:#333;margin:0 0 20px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 18px;border-radius:999px;font-weight:800;border:2px solid transparent}
+.btn-primary{background:var(--primary);color:#fff}.btn-accent{background:var(--accent);color:#fff}.btn-ghost{background:transparent;border-color:var(--primary);color:var(--primary)}
+/* Sections */
+.section{padding:40px 0}.section h2{font-size:28px;margin:0 0 16px;color:var(--ink)}.sub{color:var(--muted);margin:0 0 14px}
+.grid{display:grid;gap:18px}.grid-3{grid-template-columns:repeat(3,1fr)}.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border:1px solid #e5eaf1;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.card .content{padding:14px}
+.badge{display:inline-block;background:#e9f4ff;color:var(--primary);border:1px solid #cfe6ff;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:800}
+/* Tables & Forms */
+.table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+.table th,.table td{padding:12px 14px;border-bottom:1px solid #eef3f8}.table th{background:#f1f6ff;text-align:start;color:var(--ink)}
+.form{background:#fff;border:1px solid #e5eaf1;border-radius:14px;padding:16px;box-shadow:var(--shadow)}.form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form label{font-weight:700;color:var(--ink);margin-bottom:6px;display:block}.form input,.form select,.form textarea{width:100%;padding:10px 12px;border:1px solid #ccd9ee;border-radius:10px;font-family:inherit}
+.form .actions{display:flex;gap:10px;margin-top:8px}
+/* Misc */
+.breadcrumbs{font-size:13px;margin:8px 0 16px}.breadcrumbs a{color:#444}
+.tagline{font-weight:800;letter-spacing:.5px;color:var(--accent)}
+.list{list-style:none;padding:0;margin:0;display:grid;gap:10px}.list li{background:#fff;border:1px solid #e5eaf1;border-radius:10px;padding:10px 12px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.kpis .card h3{margin:6px 0 8px;font-size:22px;color:var(--ink)}
+/* Footer */
+.footer{background:#0f3c7f;color:#dfe9ff}
+.footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px;padding:30px 0}
+.footer a{color:#dfe9ff}.copyright{border-top:1px solid rgba(255,255,255,.15);padding:10px 0;text-align:center;font-size:13px}
+/* Responsive */
+@media (max-width:980px){.hero .wrap{grid-template-columns:1fr}.grid-3{grid-template-columns:repeat(2,1fr)}.grid-4{grid-template-columns:repeat(2,1fr)}.footer .cols{grid-template-columns:1fr 1fr}.kpis{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-4{grid-template-columns:1fr}.form .row{grid-template-columns:1fr}.menu-toggle{display:block}.nav .links{display:none}.nav .links.open{display:flex;flex-wrap:wrap;gap:8px}}
+html[dir="rtl"] body{direction:rtl}html[dir="rtl"] .nav a{margin-inline:0 12px}

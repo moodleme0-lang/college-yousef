@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا</title>
+  <meta name="author" content="يوسف الجبور">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar"><div class="container">مرحباً بكم في كلية مدينتنا ✨</div></div>
+    <nav class="container nav">
+      <div class="brand"><span class="brand-logo"></span> Our College</div>
+      <div class="links">
+        <a href="index.html" class="">الرئيسية</a>
+        <a href="academics.html" class="">البرامج الأكاديمية</a>
+        <a href="admission.html" class="">القبول والتسجيل</a>
+        <a href="gallery.html" class="">المعرض</a>
+        <a href="about.html" class="">عن الكلية</a>
+        <a href="contact.html" class="active">تواصل</a>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle Menu">☰</button>
+    </nav>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h2>تواصل معنا</h2>
+      <form class="form">
+        <div class="row">
+          <div><label for="cname">الاسم</label><input id="cname" required></div>
+          <div><label for="cemail">البريد الإلكتروني</label><input id="cemail" type="email" required></div>
+          <div><label for="ctopic">الموضوع</label><select id="ctopic" required><option value="">اختر موضوعاً</option><option>استفسار</option><option>قبول</option><option>دعم تقني</option></select></div>
+          <div><label for="cphone">الهاتف (اختياري)</label><input id="cphone" type="tel" placeholder="+970 5x xxx xxxx"></div>
+        </div>
+        <label for="cmsg">رسالتك</label><textarea id="cmsg" rows="5" required></textarea>
+        <div class="actions"><button class="btn btn-primary" type="submit">إرسال</button><a class="btn btn-ghost" href="index.html">رجوع</a></div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container cols footer-inner">
+      <div>
+        <h3>عن الكلية</h3>
+        <p>كلية حديثة تقدّم برامج أكاديمية عملية، مختبرات مجهزة، وشراكات مع سوق العمل.</p>
+      </div>
+      <div>
+        <h3>روابط سريعة</h3>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="academics.html">البرامج الأكاديمية</a></li>
+          <li><a href="admission.html">القبول والتسجيل</a></li>
+          <li><a href="gallery.html">المعرض</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>تواصل</h3>
+        <ul>
+          <li><a href="contact.html">نموذج التواصل</a></li>
+          <li><a href="news.html">الأخبار</a></li>
+          <li><a href="events.html">الفعاليات</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Our College — تصميم وتطوير: يوسف الجبور</div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

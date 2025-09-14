@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>القبول والتسجيل</title>
+  <meta name="author" content="يوسف الجبور">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar"><div class="container">مرحباً بكم في كلية مدينتنا ✨</div></div>
+    <nav class="container nav">
+      <div class="brand"><span class="brand-logo"></span> Our College</div>
+      <div class="links">
+        <a href="index.html" class="">الرئيسية</a>
+        <a href="academics.html" class="">البرامج الأكاديمية</a>
+        <a href="admission.html" class="active">القبول والتسجيل</a>
+        <a href="gallery.html" class="">المعرض</a>
+        <a href="about.html" class="">عن الكلية</a>
+        <a href="contact.html" class="">تواصل</a>
+      </div>
+      <button class="menu-toggle" aria-label="Toggle Menu">☰</button>
+    </nav>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="breadcrumbs"><a href="index.html">الرئيسية</a> / القبول والتسجيل</div>
+      <h2>نموذج التقديم</h2>
+      <form class="form" action="thanks.html" method="get">
+        <div class="row">
+          <div><label for="name">الاسم الكامل</label><input id="name" name="name" required placeholder="اكتب اسمك"></div>
+          <div><label for="email">البريد الإلكتروني</label><input id="email" name="email" type="email" required placeholder="example@mail.com"></div>
+          <div><label for="dept">القسم المرغوب</label><select id="dept" name="dept" required>
+            <option value="">اختر القسم</option>
+            <option>علوم الحاسوب</option><option>الهندسة</option><option>إدارة الأعمال</option></select></div>
+          <div><label for="gpa">المعدل التراكمي</label><input id="gpa" name="gpa" type="number" step="0.01" min="0" max="4" required></div>
+          <div><label for="phone">الهاتف</label><input id="phone" name="phone" type="tel" placeholder="+970 5x xxx xxxx"></div>
+          <div><label for="dob">تاريخ الميلاد</label><input id="dob" name="dob" type="date" required></div>
+        </div>
+        <label for="msg">رسالة/تعريف</label><textarea id="msg" name="msg" rows="5"></textarea>
+        <div class="actions"><button class="btn btn-primary" type="submit">إرسال الطلب</button><a class="btn btn-ghost" href="index.html">رجوع</a></div>
+      </form>
+      <p class="notice">* سيتم عرض صفحة تأكيد بعد الإرسال.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container cols footer-inner">
+      <div>
+        <h3>عن الكلية</h3>
+        <p>كلية حديثة تقدّم برامج أكاديمية عملية، مختبرات مجهزة، وشراكات مع سوق العمل.</p>
+      </div>
+      <div>
+        <h3>روابط سريعة</h3>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="academics.html">البرامج الأكاديمية</a></li>
+          <li><a href="admission.html">القبول والتسجيل</a></li>
+          <li><a href="gallery.html">المعرض</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>تواصل</h3>
+        <ul>
+          <li><a href="contact.html">نموذج التواصل</a></li>
+          <li><a href="news.html">الأخبار</a></li>
+          <li><a href="events.html">الفعاليات</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Our College — تصميم وتطوير: يوسف الجبور</div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
